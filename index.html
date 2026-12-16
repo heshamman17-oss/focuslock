@@ -59,6 +59,13 @@
   .warn h2{margin:0 0 10px;font-size:19px;color:#FCA5A5}
   .warn ul{margin:0;padding-inline-start:20px;color:var(--muted);font-size:14px}
   .warn li{margin:8px 0}
+
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:16px}
+  .gallery figure{margin:0;background:var(--surface);border:1px solid var(--stroke);border-radius:18px;overflow:hidden}
+  .gallery img{display:block;width:100%;height:auto;background:var(--bg)}
+  .gallery figcaption{padding:12px 14px;color:var(--muted);font-size:13px;line-height:1.6}
+  .gallery figcaption b{color:var(--text);font-size:14px;display:block;margin-bottom:2px}
+  @media (max-width:520px){.gallery{grid-template-columns:1fr 1fr;gap:12px}.gallery figcaption{padding:10px;font-size:12px}}
   footer{text-align:center;color:var(--muted);font-size:13px;margin-top:56px}
   footer a{color:var(--primary);text-decoration:none}
   code{background:var(--surface-2);padding:2px 7px;border-radius:7px;font-size:13px}
@@ -114,6 +121,29 @@
       <tr><td>الوصول للاستخدام</td><td>يعرف التطبيق الشغال في المقدمة كاحتياطي</td></tr>
       <tr><td>الإشعارات</td><td>عدّاد الجلسة وتحذير لو الحماية اتشالت</td></tr>
     </table>
+  </div>
+
+  <h2>صور من التطبيق</h2>
+  <div class="panel" style="padding:16px">
+    <p style="margin:0;color:var(--muted);font-size:13px">لقطات حقيقية من الإصدار ١.١.٠ على أندرويد ٩ (شاشة ٧٢٠×١٢٨٠).</p>
+    <div class="gallery">
+      <figure>
+        <img src="gallery-home.png" alt="الشاشة الرئيسية لتطبيق قفل التركيز" loading="lazy">
+        <figcaption><b>الشاشة الرئيسية</b>حالة الجلسة وقسم الصلاحيات وزرار «إزاي أفعّل الصلاحيات؟».</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery-guide.png" alt="دليل أول تشغيل بخطوات تفعيل الصلاحيات" loading="lazy">
+        <figcaption><b>دليل أول تشغيل</b>خطوات تفعيل الصلاحيات التلاتة، مع ملاحظة إن المسار بيختلف حسب نوع الموبايل.</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery-permissions.png" alt="كروت الصلاحيات وحالتها" loading="lazy">
+        <figcaption><b>الصلاحيات</b>كل صلاحية وشرحها وحالتها (مفعّلة أو مقفولة) وزرار يفتح شاشة الإعدادات.</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery-duration.png" alt="اختيار التطبيقات المسموحة ومدة الجلسة" loading="lazy">
+        <figcaption><b>التطبيقات المسموحة والمدة</b>عدد التطبيقات في القائمة، وخانة الدقايق وأزرار المدد السريعة.</figcaption>
+      </figure>
+    </div>
   </div>
 
   <h2>طريقة التركيب</h2>
