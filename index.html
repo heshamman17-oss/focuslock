@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قفل التركيز — FocusLock | تطبيق أندرويد لمنع التشتت</title>
+<meta name="description" content="اقفل تطبيقات التشتت بمؤقت صارم، واسمح فقط بتطبيقاتك المهمة لإنجاز مهامك.">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root{
+    --bg:#0F172A; --surface:#1E293B; --surface-2:#243247; --stroke:#334155;
+    --primary:#38BDF8; --danger:#EF4444; --ok:#22C55E;
+    --text:#F8FAFC; --muted:#94A3B8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(900px 500px at 80% -10%, rgba(56,189,248,.14), transparent 60%),
+      radial-gradient(700px 400px at 10% 0%, rgba(56,189,248,.08), transparent 55%),
+      var(--bg);
+    color:var(--text);
+    font-family:"Segoe UI", Tahoma, "Noto Kufi Arabic", system-ui, -apple-system, sans-serif;
+    line-height:1.8;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 72px}
+  header{padding:56px 0 8px;text-align:center}
+  .icon{
+    width:132px;height:132px;border-radius:30px;display:block;margin:0 auto 22px;
+    box-shadow:0 18px 50px rgba(56,189,248,.22), 0 0 0 1px var(--stroke);
+  }
+  h1{font-size:34px;margin:0 0 6px;letter-spacing:-.5px}
+  .latin{color:var(--muted);font-size:15px;letter-spacing:2px;margin-bottom:18px}
+  .tagline{font-size:19px;color:#E2E8F0;max-width:620px;margin:0 auto 28px}
+  .cta{
+    display:inline-flex;align-items:center;gap:10px;background:var(--primary);color:#06121F;
+    font-weight:700;font-size:17px;text-decoration:none;padding:16px 30px;border-radius:16px;
+    min-height:56px;box-shadow:0 10px 30px rgba(56,189,248,.28);transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .cta:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(56,189,248,.36)}
+  .meta{color:var(--muted);font-size:13px;margin-top:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:44px}
+  .card{
+    background:var(--surface);border:1px solid var(--stroke);border-radius:18px;padding:20px 20px 18px;
+  }
+  .card h3{margin:0 0 8px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .card .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--primary);margin-left:8px;vertical-align:middle}
+  h2{font-size:22px;margin:56px 0 14px}
+  .panel{background:var(--surface);border:1px solid var(--stroke);border-radius:18px;padding:22px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:right;padding:11px 6px;border-bottom:1px solid var(--stroke);vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+  tr:last-child td{border-bottom:none}
+  ol{margin:0;padding-inline-start:22px}
+  ol li{margin:10px 0}
+  .warn{background:var(--surface);border:1px solid rgba(239,68,68,.55);border-radius:18px;padding:20px}
+  .warn h2{margin:0 0 10px;font-size:19px;color:#FCA5A5}
+  .warn ul{margin:0;padding-inline-start:20px;color:var(--muted);font-size:14px}
+  .warn li{margin:8px 0}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:56px}
+  footer a{color:var(--primary);text-decoration:none}
+  code{background:var(--surface-2);padding:2px 7px;border-radius:7px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="icon" src="icon-512.png" alt="أيقونة تطبيق قفل التركيز">
+    <h1>قفل التركيز</h1>
+    <div class="latin">FOCUSLOCK</div>
+    <p class="tagline">اقفل تطبيقات التشتت بمؤقت صارم، واسمح فقط بتطبيقاتك المهمة لإنجاز مهامك.</p>
+    <a class="cta" href="https://github.com/heshamman17-oss/focuslock/raw/main/focuslock.apk" download>
+      ⬇ تحميل التطبيق — APK
+    </a>
+    <div class="meta">الإصدار 1.0 · 267 كيلوبايت · أندرويد 7.0 وأحدث</div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h3><span class="dot"></span>قائمة تطبيقاتك</h3>
+      <p>التطبيق بيعرض كل التطبيقات المثبتة، وانت تختار بس اللي محتاجها للشغل والدراسة.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot"></span>مؤقت من دقيقة لـ ١٢ ساعة</h3>
+      <p>عداد ظاهر في الشاشة وفي الإشعار. مفيش زرار إلغاء — الجلسة مش بتخلص قبل ميعادها.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot"></span>قفل فوري</h3>
+      <p>أي تطبيق مش في القائمة بيتغطى بشاشة منع فيها الوقت الباقي، وأول ما الوقت يخلص بيرجع يفتح عادي.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot"></span>حماية من الحذف</h3>
+      <p>مشرف جهاز بيمنع الحذف لحد ما يتعطّل، وأي محاولة تعطيل بتظهر تحذير.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot"></span>بيرجع لوحده</h3>
+      <p>خدمة في المقدمة + مراقب كل دقيقة + إعادة تشغيل بعد الريستارت، عشان الجلسة تكمل.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot"></span>مفيش سيرفر</h3>
+      <p>كل اختياراتك بتتحفظ على جهازك بس. مفيش حساب ومفيش تجميع بيانات.</p>
+    </div>
+  </div>
+
+  <h2>الصلاحيات وليه التطبيق محتاجها</h2>
+  <div class="panel">
+    <table>
+      <tr><th>الصلاحية</th><th>الاستخدام</th></tr>
+      <tr><td>خدمة إمكانية الوصول</td><td>يعرف إيه التطبيق اللي فتح في المقدمة ويقفل اللي مش مسموح</td></tr>
+      <tr><td>مشرف الجهاز</td><td>يمنع الحذف السريع وتعطيل الحماية أثناء الجلسة</td></tr>
+      <tr><td>الوصول للاستخدام</td><td>يعرف التطبيق الشغال في المقدمة كاحتياطي</td></tr>
+      <tr><td>الإشعارات</td><td>عدّاد الجلسة وتحذير لو الحماية اتشالت</td></tr>
+    </table>
+  </div>
+
+  <h2>طريقة التركيب</h2>
+  <div class="panel">
+    <ol>
+      <li>حمّل ملف <code>focuslock.apk</code> من الزرار فوق.</li>
+      <li>افتح الملف، ولو الجهاز سأل اسمح بالتثبيت من مصدر غير معروف.</li>
+      <li>افتح التطبيق وفعّل الصلاحيات التلاتة من الشاشة الرئيسية.</li>
+      <li>اختار التطبيقات المسموحة، اكتب المدة بالدقايق، واضغط «ابدأ الجلسة».</li>
+    </ol>
+  </div>
+
+  <div class="warn" style="margin-top:34px">
+    <h2>حدود الحماية — بصراحة</h2>
+    <ul>
+      <li><strong>ممكن:</strong> التطبيق يتقفل، الحذف يحتاج تعطيل مشرف الجهاز الأول (مع تحذير)، والإعدادات مقفولة أثناء الجلسة فمش سهل تعطّل خدمة إمكانية الوصول.</li>
+      <li><strong>مش ممكن:</strong> أندرويد مش بيسمح لأي تطبيق يمنع «الإيقاف الإجباري» أو يمنع حذف نفسه نهائي من غير Device Owner. اللي عارف يدخل Recovery أو Safe Mode يقدر يتخطى أي تطبيق من النوع ده.</li>
+      <li>المكالمات ولوحة المفاتيح والشاشة الرئيسية شغالين دايماً، عشان الموبايل يفضل صالح للطوارئ.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>مبني بـ Java خالص · الكود المصدري على <a href="https://github.com/heshamman17-oss/focuslock">GitHub</a></p>
+    <p>التصميم والهوية من Gemini · صُنع لهشام</p>
+  </footer>
+</div>
+</body>
+</html>
