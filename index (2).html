@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قفل التركيز — اقفل تطبيقات التشتت</title>
+<meta name="description" content="تطبيق أندرويد بيمنع التشتت: تختار التطبيقات اللي محتاجها، تحدد وقت، وأي تطبيق تاني يتقفل لحد ما الوقت يخلص.">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root{
+    --bg:#0F172A; --surface:#1E293B; --surface-2:#243247; --stroke:#334155;
+    --primary:#38BDF8; --text:#F8FAFC; --muted:#94A3B8; --ok:#22C55E;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Segoe UI","Tahoma",system-ui,-apple-system,sans-serif;line-height:1.75}
+  a{color:var(--primary);text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  .hero{padding:56px 0 32px;text-align:center}
+  .hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  h1{font-size:34px;margin:18px 0 8px}
+  .tag{color:var(--muted);font-size:17px;margin:0 auto;max-width:560px}
+  .cta{display:inline-block;margin-top:26px;background:var(--primary);color:#0B1220;
+    font-weight:700;font-size:18px;padding:16px 34px;border-radius:16px}
+  .cta small{display:block;font-weight:400;font-size:12px;opacity:.75}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+  .fact{background:var(--surface);border:1px solid var(--stroke);border-radius:999px;
+    padding:7px 14px;font-size:13px;color:var(--muted)}
+  section{padding:38px 0}
+  h2{font-size:24px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:14px;margin:0 0 22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--surface);border:1px solid var(--stroke);border-radius:18px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+    border-radius:50%;background:rgba(56,189,248,.14);color:var(--primary);
+    font-weight:700;font-size:14px;margin-bottom:10px}
+  .shots{display:flex;gap:14px;overflow-x:auto;padding:4px 0 10px}
+  .shots img{width:230px;border-radius:18px;border:1px solid var(--stroke);background:#0B1220}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  .steps li{position:relative;padding:16px 56px 16px 16px;background:var(--surface);
+    border:1px solid var(--stroke);border-radius:16px;margin-bottom:10px;font-size:15px}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;right:16px;top:16px;
+    width:28px;height:28px;border-radius:50%;background:rgba(56,189,248,.14);color:var(--primary);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+  .note{background:var(--surface-2);border:1px solid rgba(56,189,248,.4);border-radius:16px;
+    padding:18px;font-size:14px;margin-top:14px}
+  .note strong{color:var(--primary)}
+  .note ol{margin:10px 0 0;padding-right:20px}
+  .note ol li{margin-bottom:6px;color:var(--text)}
+  .warn{color:#FCA5A5}
+  .links{display:flex;flex-direction:column;gap:10px}
+  .link{display:flex;align-items:center;justify-content:space-between;background:var(--surface);
+    border:1px solid var(--stroke);border-radius:16px;padding:16px 18px;color:var(--text)}
+  .link span{font-size:15px;font-weight:600}
+  .link em{font-style:normal;color:var(--muted);font-size:13px;display:block;font-weight:400}
+  footer{border-top:1px solid var(--stroke);margin-top:30px;padding:26px 0 40px;
+    color:var(--muted);font-size:13px;text-align:center}
+  @media(max-width:520px){h1{font-size:28px}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+
+<div class="wrap hero">
+  <img src="icon-512.png" alt="أيقونة قفل التركيز">
+  <h1>قفل التركيز</h1>
+  <p class="tag">اقفل تطبيقات التشتت بمؤقت صارم، واسمح فقط بتطبيقاتك المهمة لحد ما الوقت يخلص.</p>
+
+  <a class="cta" href="focuslock.apk" download>حمّل التطبيق
+    <small>الإصدار 1.2.6 · 309 كيلوبايت · مجاني</small>
+  </a>
+
+  <div class="facts">
+    <div class="fact">أندرويد 7.0 وأحدث</div>
+    <div class="fact">من غير إعلانات</div>
+    <div class="fact">من غير حساب</div>
+    <div class="fact">كل حاجة على جهازك</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <h2>إزاي بيشتغل</h2>
+    <p class="sub">تلات خطوات، ومفيش زرار إلغاء.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="num">1</div>
+        <h3>اختار تطبيقاتك</h3>
+        <p>اختار بس اللي محتاجه للشغل أو الدراسة. أي تطبيق تاني هيتقفل.</p>
+      </div>
+      <div class="card">
+        <div class="num">2</div>
+        <h3>حدد وقتك</h3>
+        <p>من دقيقة لـ ١٢ ساعة. العداد بيشتغل ومش بيتوقف قبل ميعاده.</p>
+      </div>
+      <div class="card">
+        <div class="num">3</div>
+        <h3>ابدأ والباقي مقفول</h3>
+        <p>لو حاولت تفتح تطبيق مش في القائمة، هتلاقي شاشة بتقولك الوقت لسه مخلصش.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>شكل التطبيق</h2>
+    <p class="sub">صور حقيقية من التطبيق على جهاز أندرويد.</p>
+    <div class="shots">
+      <img src="shots/1-welcome.png" alt="شاشة الترحيب: قبل ما تبدأ — قفل التركيز" loading="lazy">
+      <img src="shots/2-lock-apps.png" alt="شاشة الصلاحية الأولى: قفل التطبيقات" loading="lazy">
+      <img src="shots/6-restricted.png" alt="شاشة السماح بالإعدادات المقيّدة على أندرويد 13 وأحدث" loading="lazy">
+      <img src="shots/3-notifications.png" alt="شاشة الإشعارات" loading="lazy">
+      <img src="shots/4-admin.png" alt="شاشة حماية من الحذف (صلاحية اختيارية)" loading="lazy">
+      <img src="shots/5-ready.png" alt="شاشة النهاية: جاهز — اختار تطبيقاتي" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>الصلاحيات — وليه كل واحدة</h2>
+    <p class="sub">التطبيق محتاج تلات صلاحيات بس، وكل واحدة ليها سبب. كلهم لخدمتك، ومفيش أي بيانات بتتسجل أو بتتبعت.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>قفل التطبيقات (إمكانية الوصول)</h3>
+        <p>دي اللي بتخلي التطبيق يعرف إيه اللي فتحته، ويقفل اللي مش مسموح.
+          <br><span class="warn">لو ما فعّلتهاش: مفيش قفل خالص.</span></p>
+      </div>
+      <div class="card">
+        <h3>حماية من الحذف (مشرف الجهاز)</h3>
+        <p>بيمنع حذف التطبيق أو إيقافه وانت في نص الجلسة.
+          <br><span class="warn">لو ما فعّلتهاش: التطبيق هيشتغل، بس أي حد يقدر يحذفه.</span></p>
+      </div>
+      <div class="card">
+        <h3>معرفة التطبيق الشغال (الوصول للاستخدام)</h3>
+        <p>احتياطي بيعرف إيه اللي شغال في المقدمة لو الطريقة الأولى اتأخرت.
+          <br><span class="warn">لو ما فعّلتهاش: القفل بيعتمد على إمكانية الوصول بس.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>خطوات التثبيت</h2>
+    <p class="sub">دقيقتين وتكون جاهز.</p>
+    <ol class="steps">
+      <li>اضغط «حمّل التطبيق» فوق، ولو المتصفح حذّرك إن الملف مش من المتجر، اختار «تنزيل على أي حال». التطبيق مش على Play Store، ودي حاجة عادية.</li>
+      <li>افتح الملف واضغط «تثبيت». لو ظهر «مصدر غير معروف»، اسمح للمتصفح أو مدير الملفات بالتثبيت.</li>
+      <li>افتح التطبيق، وهو هيمشي معاك خطوة بخطوة: يشرح كل صلاحية وليه محتاجها، وبعدها تختار تطبيقاتك وتبدأ أول جلسة.</li>
+    </ol>
+
+    <div class="note">
+      <strong>لو كنت على أندرويد 13 وأحدث (سامسونج، شاومي، أوبو، بيكسل…) وخدمة «قفل التركيز» مش بتتفعّل:</strong>
+      أندرويد بيمنع تشغيل خدمة إمكانية الوصول لتطبيق متثبتش من المتجر لحد ما تسمح له من صفحته:
+      <ol>
+        <li>افتح <strong>الإعدادات ← التطبيقات ← قفل التركيز</strong>.</li>
+        <li>دوس على التلات نقط (⋮) فوق، واختار <strong>«السماح بالإعدادات المقيّدة»</strong>.</li>
+        <li>ارجع لـ <strong>الإعدادات ← إمكانية الوصول</strong> وفعّل «قفل التركيز».</li>
+      </ol>
+      الخطوة دي موجودة جوه التطبيق نفسه، بصورة وشاشة كاملة.
+    </div>
+  </section>
+
+  <section>
+    <h2>آخر تحديث — 1.2.6</h2>
+    <div class="card">
+      <ul style="margin:0;padding-right:20px;color:var(--muted);font-size:14px">
+        <li>عدّاد «مختار» في شاشة اختيار التطبيقات بقى بيتحدّث مع كل توك.</li>
+        <li>زرار «الإعدادات» في كروت الصلاحيات بقى في سطر لوحده بدل ما يزنق على النص.</li>
+        <li>عنوان شاشة اختيار التطبيقات متسند يمين زي باقي الشاشة.</li>
+        <li>سطر «Allow restricted settings» في سطر إنجليزي مستقل تحت الشرح.</li>
+        <li>شرح جديد من أوله: خطوة واحدة في كل شاشة، والصلاحية الأساسية الأولى.</li>
+        <li>فحص تحديث جوه التطبيق: تنزيل وتثبيت من غير ما يفتح أي لينك برا.</li>
+        <li>قسم «من المطوّر» فيه رابط قناة هشام التقنية.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>من المطوّر</h2>
+    <div class="links">
+      <a class="link" href="https://youtube.com/@heshamtechzone" target="_blank" rel="noopener">
+        <span>قناة هشام التقنية على يوتيوب<em>شروحات ومراجعات تقنية</em></span>
+        <span aria-hidden="true">‹</span>
+      </a>
+      <a class="link" href="privacy.html">
+        <span>سياسة الخصوصية<em>إيه اللي التطبيق بياخده وليه</em></span>
+        <span aria-hidden="true">‹</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    قفل التركيز — تطبيق مجاني من هشام. مفيش سيرفر ومفيش تجميع بيانات.
+  </footer>
+</div>
+
+</body>
+</html>
