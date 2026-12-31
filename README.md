@@ -8,9 +8,9 @@
 
 ## التحميل
 
-[تحميل APK — الإصدار 1.3.15](https://github.com/heshamman17-oss/focuslock/raw/main/focuslock.apk)
+[تحميل APK — الإصدار 1.3.16](https://github.com/heshamman17-oss/focuslock/raw/main/focuslock.apk)
 
-- الحجم: 605 كيلوبايت
+- الحجم: 613 كيلوبايت
 - يعمل على أندرويد 7.0 (API 24) وأحدث
 - موقّع، وبيتثبّت عادي من غير Play Store (لازم تسمح بالتثبيت من مصدر غير معروف)
 
